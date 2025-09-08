@@ -16,14 +16,31 @@
         android:layout_centerHorizontal="true"
         android:layout_marginTop="40dp" />
 
-    <ImageView
-        android:id="@+id/diceImage"
-        android:layout_width="172dp"
-        android:layout_height="95dp"
-        android:src="@drawable/dicegeneral"
+    <!-- Dice container -->
+    <LinearLayout
+        android:id="@+id/diceContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
         android:layout_below="@id/titleText"
         android:layout_centerHorizontal="true"
-        android:layout_marginTop="60dp" />
+        android:layout_marginTop="60dp">
+
+        <ImageView
+            android:id="@+id/diceImage1"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/dicegeneral"
+            android:layout_marginEnd="16dp" />
+
+        <ImageView
+            android:id="@+id/diceImage2"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/dicegeneral"
+            android:layout_marginStart="16dp" />
+    </LinearLayout>
 
     <TextView
         android:id="@+id/diceResult"
@@ -32,7 +49,7 @@
         android:text="Please tap the button..."
         android:textSize="18sp"
         android:textStyle="bold"
-        android:layout_below="@id/diceImage"
+        android:layout_below="@id/diceContainer"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="60dp" />
 
